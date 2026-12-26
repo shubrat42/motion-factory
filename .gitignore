@@ -1,0 +1,10 @@
+.venv/
+tools/node/node_modules/
+tools/blender/
+tools/bin/
+films/*/frames/
+films/*/sound/
+films/*/out/
+.storyledger
+.DS_Store
+web/hero_aura/node_modules/

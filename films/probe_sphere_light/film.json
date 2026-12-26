@@ -1,0 +1,9 @@
+{
+  "name": "probe_sphere_light",
+  "fps": 60,
+  "frames": 180,
+  "width": 1920,
+  "height": 1080,
+  "engine": "EEVEE",
+  "story": "A red ceramic sphere sits on a dark table. One warm key light sweeps from left to right and its shadow travels across the table."
+}

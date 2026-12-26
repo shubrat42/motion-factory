@@ -1,0 +1,11 @@
+# local environment and runtime artifacts (not shipped to the repo)
+.venv/
+tools/node/node_modules/
+tools/blender/
+tools/bin/
+films/probe_sphere_light/frames/
+films/probe_sphere_light/sound/
+films/probe_sphere_light/out/
+films/probe_sphere_light/stills/
+.storyledger
+.DS_Store

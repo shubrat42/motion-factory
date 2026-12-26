@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AURA — Light, shaped.</title>
+  <link rel="icon" href="data:,">
+  <meta name="description" content="AURA — a hand-finished ceramic orb that warms a room with soft, dimmable light.">
+  <link rel="stylesheet" href="./style.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./vendor/three.module.js",
+        "three/addons/": "./vendor/addons/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <header class="nav">
+    <a class="nav__brand" href="#" aria-label="AURA home">AURA</a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="#story">Story</a>
+      <a href="#craft">Craft</a>
+      <a href="#">Buy</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="story" aria-label="AURA hero">
+      <div class="hero__canvas" id="hero-canvas" aria-hidden="true">
+        <canvas id="scene"></canvas>
+      </div>
+
+      <div class="hero__inner">
+        <div class="hero__copy">
+          <p class="eyebrow">AURA · SCULPTURAL TABLE LIGHT</p>
+
+          <h1 class="hero__title" aria-label="Light, shaped.">
+            <span class="line"><span class="line__in">Light,</span></span>
+            <span class="line"><span class="line__in line__in--accent">shaped.</span></span>
+          </h1>
+
+          <p class="hero__sub">A hand-finished ceramic orb that warms a room with soft, dimmable light.</p>
+
+          <div class="hero__cta">
+            <a class="cta" href="#" aria-label="See AURA">See AURA</a>
+            <a class="link" href="#story">The story <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+
+        <p class="hero__cue" aria-hidden="true"><span class="hero__cue-line"></span>Scroll to explore</p>
+      </div>
+    </section>
+
+    <footer class="foot" id="craft">
+      <p>© 2026 AURA Studio — Light, shaped.</p>
+    </footer>
+  </main>
+
+  <script src="./vendor/gsap.min.js"></script>
+  <script src="./vendor/ScrollTrigger.min.js"></script>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
